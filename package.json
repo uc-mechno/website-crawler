@@ -1,0 +1,13 @@
+{
+  "name": "web-crawler",
+  "version": "1.0.0",
+  "scripts": {
+    "start": "node crawler-with-progress.js"
+  },
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "json2csv": "^6.0.0-alpha.2",
+    "puppeteer": "^24.8.2"
+  }
+}
